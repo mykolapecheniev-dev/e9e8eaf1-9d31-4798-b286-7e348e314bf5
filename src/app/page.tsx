@@ -5,12 +5,12 @@ import ReactLenis from "lenis/react";
 import ContactCenter from '@/components/sections/contact/ContactCenter';
 import FeatureCardTwentySix from '@/components/sections/feature/FeatureCardTwentySix';
 import FooterCard from '@/components/sections/footer/FooterCard';
-import HeroBillboardScroll from '@/components/sections/hero/HeroBillboardScroll';
+import HeroBillboardGallery from '@/components/sections/hero/HeroBillboardGallery';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import ProductCardFour from '@/components/sections/product/ProductCardFour';
 import SplitAbout from '@/components/sections/about/SplitAbout';
 import TestimonialCardFive from '@/components/sections/testimonial/TestimonialCardFive';
-import { Leaf, Palette, Scissors, Star, Truck, Calendar, Heart, PartyPopper, Briefcase } from "lucide-react";
+import { Calendar, Heart, PartyPopper, Briefcase } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -40,12 +40,15 @@ export default function LandingPage() {
   </div>
 
   <div id="hero" data-section="hero">
-      <HeroBillboardScroll
+      <HeroBillboardGallery
       background={{ variant: "sparkles-gradient" }}
       title="Bring Life Into Your Space"
       description="Easy Flowers provides fresh, hand-picked arrangements designed to brighten your home and your heart. Crafted by artisans, delivered to your door."
-      imageSrc="http://img.b2bpic.net/free-photo/man-winter-outfits-with-bouquet-mixed-flowers_114579-2706.jpg?_wi=2"
-      imageAlt="luxurious flower bouquet bright lighting"
+      mediaItems={[
+        { imageSrc: "http://img.b2bpic.net/free-photo/man-winter-outfits-with-bouquet-mixed-flowers_114579-2706.jpg?_wi=2", imageAlt: "luxurious flower bouquet bright lighting" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/charming-florist-making-notes-phone-conversation_23-2147760942.jpg?_wi=2", imageAlt: "florist making arrangements" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/close-up-beautiful-blooming-flowers_23-2149316651.jpg?_wi=1", imageAlt: "beautiful blooming flowers" }
+      ]}
     />
   </div>
 
@@ -76,8 +79,6 @@ export default function LandingPage() {
         { id: "p2", name: "Tulip Spring Fever", price: "$38", variant: "Seasonal", imageSrc: "http://img.b2bpic.net/free-photo/vase-flower_74190-1525.jpg?_wi=2" },
         { id: "p3", name: "Sun-Kissed Joy", price: "$42", variant: "Classic", imageSrc: "http://img.b2bpic.net/free-photo/minimal-floral-arrangement-red-surface_58702-17411.jpg?_wi=2" },
         { id: "p4", name: "Bridal White Elegance", price: "$85", variant: "Premium", imageSrc: "http://img.b2bpic.net/free-photo/close-up-beautiful-blooming-flowers_23-2149316651.jpg?_wi=1" },
-        { id: "p5", name: "Wild Field Medley", price: "$50", variant: "Seasonal", imageSrc: "http://img.b2bpic.net/free-photo/fruit-bouquet-with-various-fruits_140725-6215.jpg?_wi=1" },
-        { id: "p6", name: "Exotic Dream Orchid", price: "$65", variant: "Premium", imageSrc: "http://img.b2bpic.net/free-photo/abstract-floral-design-studio_23-2151910682.jpg?_wi=1" },
       ]}
       title="Fresh Seasonal Arrangements"
       description="Browse our hand-crafted collections curated for every season."
@@ -106,9 +107,6 @@ export default function LandingPage() {
       testimonials={[
         { id: "t1", name: "Emily R.", date: "Jan 2025", title: "Great Experience", quote: "The flowers are always fresh and arrived exactly as pictured!", tag: "Gift", avatarSrc: "http://img.b2bpic.net/free-photo/middle-age-brunette-woman-wearing-apron-working-florist-shop-holding-bouquet-looking-camera-blowing-kiss-air-being-lovely-sexy-love-expression_839833-19593.jpg", imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-people-celebrating-mother-s-day_23-2151207271.jpg", imageAlt: "customer at florist counter" },
         { id: "t2", name: "John D.", date: "Feb 2025", title: "Wonderful Service", quote: "The arrangement for our anniversary was absolutely spectacular.", tag: "Anniversary", avatarSrc: "http://img.b2bpic.net/free-photo/medium-shot-people-celebrating-mother-s-day_23-2151207271.jpg", imageSrc: "http://img.b2bpic.net/free-photo/happy-birthday-card-with-flowers-assortment_23-2149077347.jpg", imageAlt: "customer picking flowers" },
-        { id: "t3", name: "Sophia L.", date: "Mar 2025", title: "Lovely Studio", quote: "Amazing customer service and high-quality floral design.", tag: "General", avatarSrc: "http://img.b2bpic.net/free-photo/happy-birthday-card-with-flowers-assortment_23-2149077347.jpg", imageSrc: "http://img.b2bpic.net/free-photo/man-giving-small-gift-box-happy-woman_23-2148013128.jpg", imageAlt: "customer receiving flower gift" },
-        { id: "t4", name: "David W.", date: "Mar 2025", title: "Perfect Bouquet", quote: "Highly recommended for any special occasion or celebration.", tag: "Gift", avatarSrc: "http://img.b2bpic.net/free-photo/man-giving-small-gift-box-happy-woman_23-2148013128.jpg", imageSrc: "http://img.b2bpic.net/free-photo/woman-holding-red-roses-bouquet-with-hearts-decoration-laughing-room-filled-with-luxury-presents-valentines-day-romantic-date-excited-blonde-girl-with-expensive-flowers-sitting_482257-51716.jpg", imageAlt: "woman in flower shop" },
-        { id: "t5", name: "Olivia M.", date: "Apr 2025", title: "Unique Styles", quote: "I love the artistic designs they create. So elegant and fresh!", tag: "Home Decor", avatarSrc: "http://img.b2bpic.net/free-photo/woman-holding-red-roses-bouquet-with-hearts-decoration-laughing-room-filled-with-luxury-presents-valentines-day-romantic-date-excited-blonde-girl-with-expensive-flowers-sitting_482257-51716.jpg", imageSrc: "http://img.b2bpic.net/free-photo/man-winter-outfits-with-bouquet-mixed-flowers_114579-2706.jpg?_wi=3", imageAlt: "luxurious flower bouquet bright lighting" },
       ]}
       title="What Our Clients Say"
       description="Heartfelt feedback from those who have experienced Easy Flowers."
