@@ -5,7 +5,7 @@ import ReactLenis from "lenis/react";
 import ContactCenter from '@/components/sections/contact/ContactCenter';
 import FeatureCardTwentySix from '@/components/sections/feature/FeatureCardTwentySix';
 import FooterCard from '@/components/sections/footer/FooterCard';
-import HeroBillboardTestimonial from '@/components/sections/hero/HeroBillboardTestimonial';
+import HeroBillboardScroll from '@/components/sections/hero/HeroBillboardScroll';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import ProductCardFour from '@/components/sections/product/ProductCardFour';
 import SplitAbout from '@/components/sections/about/SplitAbout';
@@ -40,33 +40,12 @@ export default function LandingPage() {
   </div>
 
   <div id="hero" data-section="hero">
-      <HeroBillboardTestimonial
-      useInvertedBackground={false}
+      <HeroBillboardScroll
       background={{ variant: "sparkles-gradient" }}
       title="Bring Life Into Your Space"
       description="Easy Flowers provides fresh, hand-picked arrangements designed to brighten your home and your heart. Crafted by artisans, delivered to your door."
-      testimonials={[
-        { name: "Anna S.", handle: "@anna_flow", testimonial: "The most beautiful arrangements I've ever received. Always fresh and on time!", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/man-winter-outfits-with-bouquet-mixed-flowers_114579-2706.jpg?_wi=1", imageAlt: "luxurious flower bouquet bright lighting" },
-        { name: "Mark D.", handle: "@mark_events", testimonial: "Easy Flowers makes every occasion special with their stunning designs.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/charming-florist-making-notes-phone-conversation_23-2147760942.jpg?_wi=1", imageAlt: "florist arranging flowers in studio" },
-        { name: "Sarah P.", handle: "@sarah_life", testimonial: "Impeccable quality and service. My go-to florist for every celebration.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/still-life-with-bouquet-blue-pink-wildflowers-vase_169016-58261.jpg?_wi=1", imageAlt: "elegant rose arrangement close up" },
-        { name: "Julia K.", handle: "@julia_flora", testimonial: "Beautifully crafted, vibrant colors, and long-lasting freshness.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/vase-flower_74190-1525.jpg?_wi=1", imageAlt: "tulip bunch fresh flowers" },
-        { name: "Liam T.", handle: "@liam_art", testimonial: "Simply the best floral studio in town. Truly effortless beauty.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/minimal-floral-arrangement-red-surface_58702-17411.jpg?_wi=1", imageAlt: "sunflower arrangement for gift" },
-      ]}
       imageSrc="http://img.b2bpic.net/free-photo/man-winter-outfits-with-bouquet-mixed-flowers_114579-2706.jpg?_wi=2"
-      avatars={[
-        { src: "http://img.b2bpic.net/free-photo/middle-age-brunette-woman-wearing-apron-working-florist-shop-holding-bouquet-looking-camera-blowing-kiss-air-being-lovely-sexy-love-expression_839833-19593.jpg", alt: "Happy Customer 1" },
-        { src: "http://img.b2bpic.net/free-photo/medium-shot-people-celebrating-mother-s-day_23-2151207271.jpg", alt: "Happy Customer 2" },
-        { src: "http://img.b2bpic.net/free-photo/happy-birthday-card-with-flowers-assortment_23-2149077347.jpg", alt: "Happy Customer 3" },
-        { src: "http://img.b2bpic.net/free-photo/man-giving-small-gift-box-happy-woman_23-2148013128.jpg", alt: "Happy Customer 4" },
-        { src: "http://img.b2bpic.net/free-photo/woman-holding-red-roses-bouquet-with-hearts-decoration-laughing-room-filled-with-luxury-presents-valentines-day-romantic-date-excited-blonde-girl-with-expensive-flowers-sitting_482257-51716.jpg", alt: "Happy Customer 5" },
-      ]}
-      marqueeItems={[
-        { type: "text-icon", text: "Fresh Daily", icon: Star },
-        { type: "text-icon", text: "Artisanal Designs", icon: Palette },
-        { type: "text-icon", text: "Eco-Friendly", icon: Leaf },
-        { type: "text-icon", text: "Same-Day Delivery", icon: Truck },
-        { type: "text-icon", text: "Hand-Tied", icon: Scissors },
-      ]}
+      imageAlt="luxurious flower bouquet bright lighting"
     />
   </div>
 
