@@ -65,7 +65,7 @@ export default function LandingPage() {
           handle: "@anna_flow",
           testimonial: "The most beautiful arrangements I've ever received. Always fresh and on time!",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/man-winter-outfits-with-bouquet-mixed-flowers_114579-2706.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-winter-outfits-with-bouquet-mixed-flowers_114579-2706.jpg?_wi=1",
           imageAlt: "luxurious flower bouquet bright lighting",
         },
         {
@@ -73,7 +73,7 @@ export default function LandingPage() {
           handle: "@mark_events",
           testimonial: "Easy Flowers makes every occasion special with their stunning designs.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/charming-florist-making-notes-phone-conversation_23-2147760942.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/charming-florist-making-notes-phone-conversation_23-2147760942.jpg?_wi=1",
           imageAlt: "florist arranging flowers in studio",
         },
         {
@@ -81,7 +81,7 @@ export default function LandingPage() {
           handle: "@sarah_life",
           testimonial: "Impeccable quality and service. My go-to florist for every celebration.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-with-bouquet-blue-pink-wildflowers-vase_169016-58261.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/still-life-with-bouquet-blue-pink-wildflowers-vase_169016-58261.jpg?_wi=1",
           imageAlt: "elegant rose arrangement close up",
         },
         {
@@ -89,7 +89,7 @@ export default function LandingPage() {
           handle: "@julia_flora",
           testimonial: "Beautifully crafted, vibrant colors, and long-lasting freshness.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/vase-flower_74190-1525.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/vase-flower_74190-1525.jpg?_wi=1",
           imageAlt: "tulip bunch fresh flowers",
         },
         {
@@ -97,11 +97,11 @@ export default function LandingPage() {
           handle: "@liam_art",
           testimonial: "Simply the best floral studio in town. Truly effortless beauty.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/minimal-floral-arrangement-red-surface_58702-17411.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/minimal-floral-arrangement-red-surface_58702-17411.jpg?_wi=1",
           imageAlt: "sunflower arrangement for gift",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/man-winter-outfits-with-bouquet-mixed-flowers_114579-2706.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/man-winter-outfits-with-bouquet-mixed-flowers_114579-2706.jpg?_wi=2"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/middle-age-brunette-woman-wearing-apron-working-florist-shop-holding-bouquet-looking-camera-blowing-kiss-air-being-lovely-sexy-love-expression_839833-19593.jpg",
@@ -174,7 +174,7 @@ export default function LandingPage() {
           description: "Enjoy the beauty of fresh blooms as soon as the same day.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/charming-florist-making-notes-phone-conversation_23-2147760942.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/charming-florist-making-notes-phone-conversation_23-2147760942.jpg?_wi=2"
       mediaAnimation="blur-reveal"
     />
   </div>
@@ -191,42 +191,42 @@ export default function LandingPage() {
           name: "Morning Rose Delight",
           price: "$45",
           variant: "Classic",
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-with-bouquet-blue-pink-wildflowers-vase_169016-58261.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/still-life-with-bouquet-blue-pink-wildflowers-vase_169016-58261.jpg?_wi=2",
         },
         {
           id: "p2",
           name: "Tulip Spring Fever",
           price: "$38",
           variant: "Seasonal",
-          imageSrc: "http://img.b2bpic.net/free-photo/vase-flower_74190-1525.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/vase-flower_74190-1525.jpg?_wi=2",
         },
         {
           id: "p3",
           name: "Sun-Kissed Joy",
           price: "$42",
           variant: "Classic",
-          imageSrc: "http://img.b2bpic.net/free-photo/minimal-floral-arrangement-red-surface_58702-17411.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/minimal-floral-arrangement-red-surface_58702-17411.jpg?_wi=2",
         },
         {
           id: "p4",
           name: "Bridal White Elegance",
           price: "$85",
           variant: "Premium",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-beautiful-blooming-flowers_23-2149316651.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-beautiful-blooming-flowers_23-2149316651.jpg?_wi=1",
         },
         {
           id: "p5",
           name: "Wild Field Medley",
           price: "$50",
           variant: "Seasonal",
-          imageSrc: "http://img.b2bpic.net/free-photo/fruit-bouquet-with-various-fruits_140725-6215.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fruit-bouquet-with-various-fruits_140725-6215.jpg?_wi=1",
         },
         {
           id: "p6",
           name: "Exotic Dream Orchid",
           price: "$65",
           variant: "Premium",
-          imageSrc: "http://img.b2bpic.net/free-photo/abstract-floral-design-studio_23-2151910682.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/abstract-floral-design-studio_23-2151910682.jpg?_wi=1",
         },
       ]}
       title="Fresh Seasonal Arrangements"
@@ -243,21 +243,21 @@ export default function LandingPage() {
           title: "Subscription Services",
           description: "Regular weekly or monthly flower deliveries.",
           buttonIcon: "Calendar",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-beautiful-blooming-flowers_23-2149316651.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-beautiful-blooming-flowers_23-2149316651.jpg?_wi=2",
           imageAlt: "wedding flower bouquet white roses",
         },
         {
           title: "Wedding Design",
           description: "Tailor-made floral styling for your big day.",
           buttonIcon: "Heart",
-          imageSrc: "http://img.b2bpic.net/free-photo/fruit-bouquet-with-various-fruits_140725-6215.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fruit-bouquet-with-various-fruits_140725-6215.jpg?_wi=2",
           imageAlt: "wildflower bouquet colorful rustic",
         },
         {
           title: "Event Florals",
           description: "Arrangements for corporate and private events.",
           buttonIcon: "PartyPopper",
-          imageSrc: "http://img.b2bpic.net/free-photo/abstract-floral-design-studio_23-2151910682.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/abstract-floral-design-studio_23-2151910682.jpg?_wi=2",
           imageAlt: "exotic flower orchid centerpiece",
         },
         {
@@ -330,7 +330,7 @@ export default function LandingPage() {
           quote: "I love the artistic designs they create. So elegant and fresh!",
           tag: "Home Decor",
           avatarSrc: "http://img.b2bpic.net/free-photo/woman-holding-red-roses-bouquet-with-hearts-decoration-laughing-room-filled-with-luxury-presents-valentines-day-romantic-date-excited-blonde-girl-with-expensive-flowers-sitting_482257-51716.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/man-winter-outfits-with-bouquet-mixed-flowers_114579-2706.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-winter-outfits-with-bouquet-mixed-flowers_114579-2706.jpg?_wi=3",
           imageAlt: "luxurious flower bouquet bright lighting",
         },
       ]}
